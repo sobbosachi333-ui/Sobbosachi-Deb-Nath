@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">RxLedger</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_dispense">Dispense</string>
+    <string name="nav_pricing">Pricing</string>
+
+    <string name="overview_title">Dispensary Overview</string>
+    <string name="overview_banner_desc">Managed pharmacy counter and digital price ledger</string>
+    <string name="kpi_cost_value">Buying Value</string>
+    <string name="kpi_retail_value">Selling Value</string>
+    <string name="kpi_potential_profit">Potential Profit</string>
+    <string name="kpi_realized_profit">Realized Profit</string>
+
+    <string name="action_add_medicine">Add Medicine</string>
+    <string name="action_new_sale">New Dispense</string>
+    <string name="action_price_calc">Price Calc</string>
+    <string name="action_load_sample">Load Sample Formulary</string>
+    <string name="action_save">Save Medicine</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_complete_sale">Complete Sale</string>
+    <string name="action_clear_cart">Clear</string>
+
+    <string name="label_buying_box">Buying / Box</string>
+    <string name="label_buying_tablet">Buying / Tablet</string>
+    <string name="label_selling_box">Selling / Box</string>
+    <string name="label_selling_tablet">Selling / Tablet</string>
+    <string name="label_box_profit">Box Profit</string>
+    <string name="label_tablet_profit">Tablet Profit</string>
+    <string name="label_tablets_per_box">Tablets per Box</string>
+
+    <string name="empty_inventory_title">Your pharmacy ledger is empty</string>
+    <string name="empty_inventory_subtitle">Track buying price, selling price, box price, and per-tablet pricing for every medicine.</string>
+    <string name="search_medicines_hint">Search medicine, generic, or batch...</string>
+
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search inventory</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_add_medicine">Add new medicine</string>
+    <string name="cd_restock_box">Add one box to stock</string>
+    <string name="cd_add_to_cart">Add to dispense cart</string>
+    <string name="cd_remove_item">Remove item</string>
+    <string name="cd_settings">Pharmacy settings</string>
+</resources>
